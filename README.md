@@ -1,5 +1,5 @@
-# Meridian
+# Terrascope
 
-Geospatial site feasibility prototype for real estate development. The browser application combines public parcel data, environmental screening, zoning evidence, scenario modeling and preliminary feasibility reporting.
+Browser-based land feasibility and development scenario workbench. Reconstructed from the approved website export into separate JavaScript, CSS, markup and vendor assets.
 
-Application source upload pending. No production deployment is claimed.
+Run `python3 -m http.server 8000` in the repository root and open `http://localhost:8000`. Static deployment requires no build step. This prototype is not a substitute for professional due diligence.

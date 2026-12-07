@@ -1,0 +1,4 @@
+
+#demo-view .inspector[data-phase="done"] #run{background:transparent!important;border-color:transparent!important;color:#b6c6d8!important;font-weight:500!important;box-shadow:none!important;min-height:0!important;padding:5px 8px!important}
+#demo-view .inspector[data-phase="done"] #run:hover{background:#253244!important;color:#eff5ff!important}
+#demo-view .brief{gap:11px}#demo-view .brief-header{padding-bottom:9px}#demo-view .brief-header small{margin-bottom:4px}#demo-view .brief-verdict{padding:11px}#demo-view .brief-verdict h3{font-size:21px}#demo-view .brief-facts>div{padding:8px 10px}#demo-view .brief-list li{padding:7px 0}#demo-view .brief-footer{padding-top:8px}
